@@ -1,0 +1,7 @@
+DIRPATH=C:\Users\eduar\OneDrive\Documents\Séptimo semestre\Programación web\Login con dashboard
+EXTENSIONES=.html,.css,.cs,.js
+IGNORAR_DIRECTORIOS=.env,.vscode,img
+COMENTARIOS=//,#
+COMENTARIOS_MULTILINEA=/*,*/;""",""";''','''
+
+
